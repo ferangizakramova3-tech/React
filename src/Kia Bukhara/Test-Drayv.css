@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+.drive-body {
+  width: 100%;
+  padding: 80px 40px;
+  background: #0e1d28;
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+}
+
+.drive-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.drive-img {
+  height: 560px;
+  border-radius: 12px;
+  background-image: url("/Kia Pictures/test drayv.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.35);
+  position: relative;
+  overflow: hidden;
+}
+
+.drive-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  border: 1px solid rgba(219, 234, 254, 0.1);
+  pointer-events: none;
+}
+
+
+
+.drive-stn {
+  margin: 0;
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.drive-stn2 {
+  width: min(520px, 100%);
+  margin: 18px 0 32px;
+  color: rgba(196, 199, 204, 1);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.drive-success {
+  padding: 14px 20px;
+  margin-bottom: 22px;
+  border-radius: 8px;
+  background: rgba(2, 195, 154, 0.12);
+  border: 1px solid rgba(2, 195, 154, 0.35);
+  color: #02c39a;
+  font-size: 14px;
+  font-weight: 700;
+  animation: successPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes successPop {
+  from { opacity: 0; transform: translateY(-12px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.drive-form {
+  width: 100%;
+}
+
+.drive-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.drive-inp1,
+.drive-inp2,
+.drive-inp3 {
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  outline: none;
+  background: #1a2d3d;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: background 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.drive-inp1,
+.drive-inp2 {
+  height: 56px;
+  padding: 0 20px;
+  border-radius: 8px;
+}
+
+.drive-inp2 {
+  margin-top: 16px;
+  cursor: pointer;
+}
+
+.drive-inp3 {
+  height: 130px;
+  margin-top: 16px;
+  padding: 16px 20px;
+  resize: none;
+  border-radius: 8px;
+}
+
+.drive-inp1::placeholder,
+.drive-inp3::placeholder {
+  color: rgba(120, 135, 150, 1);
+}
+
+.drive-inp1:focus,
+.drive-inp2:focus,
+.drive-inp3:focus {
+  background: #1f3547;
+  border-color: rgba(219, 234, 254, 0.35);
+  box-shadow: 0 0 0 4px rgba(219, 234, 254, 0.07);
+}
+
+.drive-inp2 option {
+  background: #1a2d3d;
+  color: #ffffff;
+}
+
+.drive-btn {
+  width: 100%;
+  height: 60px;
+  margin-top: 18px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #061520;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.drive-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  background: transparent;
+  color: #ffffff;
+  box-shadow: 0 14px 40px rgba(255, 255, 255, 0.1);
+}
+
+.drive-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 920px) {
+  .drive-body {
+    padding: 52px 20px;
+  }
+
+  .drive-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .drive-img {
+    height: 380px;
+  }
+}
+
+@media (max-width: 560px) {
+  .drive-box {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .drive-img {
+    height: 280px;
+  }
+
+  .drive-stn {
+    font-size: 32px;
+  }
+
+  .drive-stn2 {
+    font-size: 15px;
+  }
+}

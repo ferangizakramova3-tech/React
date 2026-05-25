@@ -1,0 +1,359 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+.car-page {
+  min-height: 100vh;
+  background: #061520;
+  font-family: "Inter", sans-serif;
+}
+
+.car-loading {
+  padding: 80px;
+  color: white;
+  text-align: center;
+}
+
+.car-hero {
+  width: min(1280px, 100%);
+  min-height: 640px;
+  margin: 0 auto;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  animation: carHeroReveal 0.85s ease both;
+}
+
+.car-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(2, 6, 23, 0.86) 0%, rgba(2, 6, 23, 0.38) 52%, rgba(2, 6, 23, 0.2) 100%),
+    linear-gradient(180deg, rgba(2, 6, 23, 0.12) 0%, rgba(2, 6, 23, 0.72) 100%);
+}
+
+.car-hero-overlay {
+  position: relative;
+  z-index: 2;
+  min-height: 640px;
+  padding: 0 40px 58px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  animation: carTextReveal 0.85s ease 0.12s both;
+}
+
+.car-hero-overlay span {
+  color: #dbeafe;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.car-hero-overlay h1 {
+  margin: 12px 0 18px;
+  color: #ffffff;
+  font-size: clamp(58px, 9vw, 112px);
+  font-weight: 900;
+  line-height: 0.9;
+  font-style: italic;
+}
+
+.car-hero-overlay p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.82);
+  font-size: 24px;
+}
+
+.car-hero-overlay b {
+  color: #ffffff;
+  font-size: 28px;
+}
+
+.car-hero-overlay button {
+  width: 260px;
+  height: 48px;
+  margin-top: 24px;
+  border: none;
+  background: #dbeafe;
+  color: #061520;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.car-hero-overlay button:hover {
+  transform: translateY(-3px);
+  background: #ffffff;
+}
+
+.complect-section {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 42px 30px 34px;
+}
+
+.complect-section h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.complect-section > p {
+  margin: 14px 0 34px;
+  color: rgba(226, 232, 240, 0.74);
+  text-align: center;
+}
+
+.complect-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.complect-card {
+  min-height: 86px;
+  padding: 22px 30px;
+  background: #0b1c29;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 220px 160px;
+  gap: 24px;
+  align-items: center;
+  animation: complectUp 0.75s ease both;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.complect-card:hover {
+  transform: translateY(-2px);
+  background: #102434;
+}
+
+.complect-card h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.complect-card p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.72);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.complect-price span {
+  display: block;
+  color: rgba(148, 163, 184, 1);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.complect-price b {
+  display: block;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: right;
+}
+
+.complect-card button {
+  height: 38px;
+  border: none;
+  background: #ffffff;
+  color: #061520;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.complect-card button:hover {
+  transform: translateY(-2px);
+  background: #dbeafe;
+}
+
+.car-features {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 28px 30px 80px;
+}
+
+.car-feature {
+  min-height: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+  border-top: 1px solid rgba(219, 234, 254, 0.1);
+  animation: featureFromLeft 0.85s ease both;
+}
+
+.car-feature.reverse {
+  animation: featureFromRight 0.85s ease both;
+}
+
+.car-feature-img {
+  height: 430px;
+  overflow: hidden;
+}
+
+.car-feature-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.car-feature:hover .car-feature-img img {
+  transform: scale(1.05);
+}
+
+.car-feature-text {
+  max-width: 520px;
+}
+
+.car-feature-text h2 {
+  margin: 0 0 26px;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.car-feature-text p {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.76);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.car-feature.reverse .car-feature-img {
+  order: 2;
+}
+
+.car-feature.reverse .car-feature-text {
+  order: 1;
+}
+
+@keyframes carHeroReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes carTextReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes complectUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes featureFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes featureFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 850px) {
+  .car-hero,
+  .car-hero-overlay {
+    min-height: 520px;
+  }
+
+  .car-hero-overlay {
+    padding: 0 22px 42px;
+  }
+
+  .car-hero-overlay p {
+    font-size: 18px;
+  }
+
+  .complect-card {
+    grid-template-columns: 1fr;
+  }
+
+  .complect-price span,
+  .complect-price b {
+    text-align: left;
+  }
+
+  .car-features {
+    padding: 10px 14px 52px;
+  }
+
+  .car-feature,
+  .car-feature.reverse {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 32px 0;
+  }
+
+  .car-feature-img,
+  .car-feature.reverse .car-feature-img {
+    order: 1;
+    height: 300px;
+  }
+
+  .car-feature-text,
+  .car-feature.reverse .car-feature-text {
+    order: 2;
+  }
+
+  .car-feature-text h2 {
+    font-size: 28px;
+  }
+}

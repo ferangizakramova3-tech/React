@@ -1,0 +1,246 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+.manzil-body {
+  width: 100%;
+  padding: 56px 40px 72px;
+  background: #061520;
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+}
+
+.manzil-title,
+.manzil-stn {
+  margin: 0 0 34px;
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 1.1;
+  font-weight: 900;
+  text-align: center;
+  animation: manzilTitleReveal 0.75s ease both;
+}
+
+.manzil-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 0.75fr;
+  gap: 34px;
+  align-items: stretch;
+}
+
+.manzil-img {
+  min-height: 500px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-image:
+    linear-gradient(180deg, rgba(2, 6, 23, 0.02), rgba(2, 6, 23, 0.18)),
+    url("../Kia Pictures/Xarita.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.28);
+  animation: manzilFromLeft 0.9s ease both;
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.manzil-box {
+  min-height: 500px;
+  padding: 58px 36px;
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(219, 234, 254, 0.04), rgba(219, 234, 254, 0)),
+    #0e1d28;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  animation: manzilFromRight 0.9s ease both;
+  transition: transform 0.45s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.manzil-label {
+  margin-bottom: 14px;
+  color: #dbeafe;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.manzil-box h3,
+.manzil-stn2 {
+  margin: 0 0 28px;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.manzil-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.manzil-child {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.manzil-icon,
+.manzil-icon1,
+.manzil-icon2,
+.manzil-icon3 {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background-color: rgba(219, 234, 254, 0.08);
+  background-size: 16px 16px;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+}
+
+.manzil-icon1 {
+  background-image: url("../Kia Pictures/icon1.png");
+}
+
+.manzil-icon2 {
+  background-image: url("../Kia Pictures/icon2.png");
+}
+
+.manzil-icon3 {
+  background-image: url("../Kia Pictures/icon3.png");
+}
+
+.manzil-child p,
+.manzil-stn3 {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.82);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.drive-call {
+  width: 100%;
+  height: 52px;
+  margin-top: 34px;
+  border: 1px solid rgba(219, 234, 254, 0.28);
+  border-radius: 8px;
+  background: transparent;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.drive-call:hover {
+  transform: translateY(-3px);
+  background: #ffffff;
+  color: #061520;
+  border-color: #ffffff;
+}
+
+.manzil-container:hover .manzil-img {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 34px 90px rgba(0, 0, 0, 0.36);
+}
+
+.manzil-container:hover .manzil-box {
+  transform: translateY(-6px);
+  border-color: rgba(219, 234, 254, 0.22);
+  background: #102434;
+}
+
+@keyframes manzilTitleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes manzilFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes manzilFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 920px) {
+  .manzil-body {
+    padding: 44px 14px 52px;
+  }
+
+  .manzil-title,
+  .manzil-stn {
+    font-size: 32px;
+  }
+
+  .manzil-container {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .manzil-img {
+    min-height: 340px;
+  }
+
+  .manzil-box {
+    min-height: auto;
+    padding: 34px 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .manzil-img {
+    min-height: 260px;
+  }
+
+  .manzil-box h3,
+  .manzil-stn2 {
+    font-size: 24px;
+  }
+
+  .manzil-child {
+    align-items: flex-start;
+  }
+
+  .manzil-child p,
+  .manzil-stn3 {
+    font-size: 15px;
+  }
+}

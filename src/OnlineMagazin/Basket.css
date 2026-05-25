@@ -1,0 +1,150 @@
+.admin-basket-page {
+    width: 100%;
+}
+
+.admin-basket-header {
+    background: white;
+    border: 1px solid #e5eaf3;
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.admin-basket-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #0f172a;
+}
+
+.admin-basket-header p {
+    margin: 6px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.admin-basket-header span {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.orders-list {
+    display: grid;
+    gap: 16px;
+}
+
+.orders-empty {
+    background: white;
+    border: 1px dashed #cbd5e1;
+    border-radius: 18px;
+    padding: 34px;
+    text-align: center;
+    color: #64748b;
+}
+
+.order-card {
+    background: white;
+    border: 1px solid #e5eaf3;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.order-top {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e5eaf3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.order-top h3 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 18px;
+}
+
+.order-top p {
+    margin: 6px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.order-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.order-actions b {
+    color: #16a34a;
+    font-size: 22px;
+}
+
+.order-actions button {
+    height: 36px;
+    border: none;
+    border-radius: 10px;
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 0 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.order-items {
+    padding: 16px 24px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.order-img {
+    width: 58px;
+    height: 58px;
+    border-radius: 12px;
+    background: #eef2ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-size: 11px;
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+.order-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-info {
+    flex: 1;
+}
+
+.order-info h4 {
+    margin: 0;
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.order-info p {
+    margin: 6px 0 0;
+    color: #64748b;
+}
+
+.order-item strong {
+    color: #16a34a;
+}

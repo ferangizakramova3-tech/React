@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+.model-page {
+  min-height: 100vh;
+  background: #061520;
+  font-family: "Inter", sans-serif;
+}
+
+.model-page-section {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 28px 30px 70px;
+}
+
+.model-page-section h1 {
+  margin: 0 0 28px;
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  animation: modelTitleUp 0.7s ease both;
+}
+
+.model-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.model-page-card {
+  background: #0b1c29;
+  overflow: hidden;
+  animation: modelCardUp 0.75s ease both;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.model-page-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.28);
+}
+
+.model-page-card img {
+  width: 100%;
+  height: 196px;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.model-page-card:hover img {
+  transform: scale(1.05);
+}
+
+.model-page-info {
+  padding: 22px 28px 28px;
+}
+
+.model-page-info h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.model-page-info span {
+  display: block;
+  margin-bottom: 6px;
+  color: rgba(148, 163, 184, 1);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.model-page-info p {
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.model-page-info button {
+  width: 100%;
+  height: 38px;
+  border: 1px solid rgba(219, 234, 254, 0.45);
+  background: transparent;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.model-page-info button:hover {
+  background: #ffffff;
+  color: #061520;
+  transform: translateY(-2px);
+}
+
+@keyframes modelTitleUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modelCardUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 950px) {
+  .model-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .model-page-section {
+    padding: 24px 14px 48px;
+  }
+
+  .model-page-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .model-page-card img {
+    height: 220px;
+  }
+}

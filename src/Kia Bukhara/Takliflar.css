@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+.takliflar-container {
+  width: 100%;
+  padding: 56px 40px 64px;
+  background: #061520;
+  font-family: "Inter", sans-serif;
+  overflow: hidden;
+}
+
+.taklif-stn {
+  margin: 0 0 30px;
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 1.1;
+  font-weight: 800;
+  text-align: center;
+  animation: titleFadeUp 0.7s ease both;
+}
+
+.takliflar-grid {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.taklif-card {
+  position: relative;
+  min-height: 310px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+  animation: cardFadeUp 0.75s ease both;
+}
+
+.servis-card {
+  animation-delay: 0.12s;
+}
+
+.taklif-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s ease;
+}
+
+.taklif-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(2, 6, 23, 0.05) 0%, rgba(2, 6, 23, 0.25) 38%, rgba(2, 6, 23, 0.88) 100%),
+    linear-gradient(90deg, rgba(2, 6, 23, 0.78) 0%, rgba(2, 6, 23, 0.18) 70%);
+  transition: background 0.35s ease;
+}
+
+.kredit-card {
+  background-image: url("/Kia Pictures/servis1.svg");
+}
+
+.servis-card {
+  background-image: url("/Kia Pictures/servis2.svg");
+}
+
+.taklif-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  min-height: 310px;
+  padding: 42px 40px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.taklif-content h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.taklif-content p {
+  width: min(360px, 100%);
+  margin: 0;
+  color: rgba(226, 232, 240, 0.86);
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.taklif-link {
+  width: fit-content;
+  height: 42px;
+  margin-top: 22px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.icon {
+  width: 7px;
+  height: 12px;
+  display: inline-block;
+  background-image: url("../Kia Pictures/Icon (3).png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.25s ease;
+}
+
+.taklif-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 32px 85px rgba(0, 0, 0, 0.34);
+}
+
+.taklif-card:hover::before {
+  transform: scale(1.08);
+}
+
+.taklif-card:hover::after {
+  background:
+    linear-gradient(180deg, rgba(2, 6, 23, 0.02) 0%, rgba(2, 6, 23, 0.18) 35%, rgba(2, 6, 23, 0.9) 100%),
+    linear-gradient(90deg, rgba(2, 6, 23, 0.68) 0%, rgba(2, 6, 23, 0.08) 72%);
+}
+
+.taklif-card:hover .icon {
+  transform: translateX(5px);
+}
+
+@keyframes titleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 850px) {
+  .takliflar-container {
+    padding: 38px 14px 46px;
+  }
+
+  .taklif-stn {
+    font-size: 30px;
+  }
+
+  .takliflar-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .taklif-card,
+  .taklif-content {
+    min-height: 280px;
+  }
+
+  .taklif-content {
+    padding: 32px 24px 28px;
+  }
+
+  .taklif-content h3 {
+    font-size: 26px;
+  }
+
+  .taklif-content p {
+    font-size: 15px;
+  }
+}

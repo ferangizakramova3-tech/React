@@ -1,0 +1,213 @@
+{
+  "OnPage": [
+    {
+      "CarName": "KIA K3",
+      "video": "/Kia Pictures/kia video.mp4",
+      "id": "zKUN_ro06HU"
+    },
+    {
+      "CarName": "KIA SONET",
+      "video": "/Kia Pictures/kia sonet.mp4",
+      "id": "Ruqmik29qO8"
+    }
+  ],
+  "Cars": [
+    {
+      "carName": "KIA K5",
+      "img": "/Kia Pictures/Rectangle.svg",
+      "firstPay": "179 900 000",
+      "monthPay": "4 600 000",
+      "sec": "9.3",
+      "type": "engine",
+      "engine": "2.5L",
+      "driv": "FWD",
+      "id": "paOiWCig-BY"
+    },
+    {
+      "carName": "KIA EV9",
+      "img": "/Kia Pictures/Kia EV9.svg",
+      "firstPay": "596 900 000",
+      "monthPay": "12 600 000",
+      "sec": "5.3",
+      "type": "range",
+      "range": "541",
+      "driv": "AWD",
+      "id": "CT4GpMJNDBs"
+    }
+  ],
+  "models": [
+    {
+      "name": "KIA K5",
+      "category": "Business Sedan",
+      "img": "/Kia Pictures/kia k5.svg",
+      "bigimg": "/Kia Pictures/kia k5.big.svg",
+      "money": "349 900 000",
+      "complectations": [
+        {
+          "id": "1779433684280",
+          "name": "Comfort",
+          "description": "LED fara, Kruiz-kontrol, 8-dyuymli displey, Orqa ko'rinish kamerasi.",
+          "price": "349 900 000"
+        }
+      ],
+      "features": [
+        {
+          "id": "1",
+          "title": "Aqlli texnologiyalar va mislsiz qulaylik",
+          "description": "Interyer haydovchi atrofida qurilgan. Zamonaviy ekran va yuqori sifatli materiallar har bir safarni qulay qiladi.",
+          "img": "/Kia Pictures/kia k5.big.svg"
+        },
+        {
+          "id": "2",
+          "title": "Qulay salon va zamonaviy boshqaruv",
+          "description": "Keng salon, qulay o'rindiqlar va zamonaviy texnologiyalar haydash zavqini oshiradi.",
+          "img": "/Kia Pictures/kia k5.big.svg"
+        }
+      ],
+      "id": "vzTwdQi_92A"
+    },
+    {
+      "name": "KIA K9",
+      "category": "BUSINESS SEDAN",
+      "img": "/Kia Pictures/kia k9.svg",
+      "bigimg": "/Kia Pictures/kia k9.svg",
+      "money": "1 119 900 000",
+      "complectations": [
+        {
+          "id": "1779434646327",
+          "name": "Comfort",
+          "description": "LED fara, Kruiz-kontrol, 8-dyuymli displey, Orqa ko'rinish kamerasi.",
+          "price": "349 900 000"
+        },
+        {
+          "id": "1779434670645",
+          "name": "Luxe",
+          "description": "Elektron to'xtash tormozi, Ikki zonali iqlim-nazorat, Smart Key tizimi.",
+          "price": "369 900 000"
+        },
+        {
+          "id": "1779434703624",
+          "name": "Prestige",
+          "description": "Atrofni ko'rish kamerasi (AVM), Ko'rinmas zonalarni kuzatish, Simsiz zaryadlash.",
+          "price": "389 900 000"
+        },
+        {
+          "id": "1779434729279",
+          "name": "Style",
+          "description": "18-dyuymli disklar, Bose audiotizimi, Salonning konturli yoritilishi.",
+          "price": "409 900 000"
+        },
+        {
+          "id": "1779434756329",
+          "name": "GT Line Premium",
+          "description": "Sportiv eksteryer, Panoramali tom, Ventilyatsiya qilinadigan o'rindiqlar.",
+          "price": "449 900 000"
+        }
+      ],
+      "features": [
+        {
+          "id": "1",
+          "title": "Aqlli texnologiyalar va mislsiz qulaylik",
+          "description": "Interyer haydovchi atrofida qurilgan. Zamonaviy ekran va yuqori sifatli materiallar har bir safarni qulay qiladi.",
+          "img": "/Kia Pictures/kia k9.svg"
+        },
+        {
+          "id": "2",
+          "title": "Qulay salon va zamonaviy boshqaruv",
+          "description": "Keng salon, qulay o'rindiqlar va zamonaviy texnologiyalar haydash zavqini oshiradi.",
+          "img": "/Kia Pictures/kia k9.svg"
+        }
+      ],
+      "id": "3SetgMT7utA"
+    },
+    {
+      "name": "KIA SONET",
+      "category": "Business Sedan",
+      "img": "/Kia Pictures/kia onet.svg",
+      "bigimg": "/Kia Pictures/kia onet.svg",
+      "money": "199 900 000",
+      "complectations": [
+        {
+          "id": "1779435281715",
+          "name": "Comfort",
+          "description": "LED fara, Kruiz-kontrol, 8-dyuymli displey, Orqa ko'rinish kamerasi.",
+          "price": "349 900 000"
+        },
+        {
+          "id": "1779435304009",
+          "name": "Luxe",
+          "description": "Elektron to'xtash tormozi, Ikki zonali iqlim-nazorat, Smart Key tizimi.",
+          "price": "369 900 000"
+        },
+        {
+          "id": "1779435338084",
+          "name": "Prestige",
+          "description": "Atrofni ko'rish kamerasi (AVM), Ko'rinmas zonalarni kuzatish, Simsiz zaryadlash.",
+          "price": "389 900 000"
+        },
+        {
+          "id": "1779435362659",
+          "name": "Style",
+          "description": "18-dyuymli disklar, Bose audiotizimi, Salonning konturli yoritilishi.",
+          "price": "409 900 000"
+        }
+      ],
+      "features": [
+        {
+          "id": "1",
+          "title": "Aqlli texnologiyalar va mislsiz qulaylik",
+          "description": "Interyer haydovchi atrofida qurilgan. Zamonaviy ekran va yuqori sifatli materiallar har bir safarni qulay qiladi.",
+          "img": "/Kia Pictures/kia onet.jpg"
+        },
+        {
+          "id": "2",
+          "title": "Qulay salon va zamonaviy boshqaruv",
+          "description": "Keng salon, qulay o'rindiqlar va zamonaviy texnologiyalar haydash zavqini oshiradi.",
+          "img": "/Kia Pictures/kia onet.jpg"
+        }
+      ],
+      "id": "N51yItPv2Sk"
+    },
+    {
+      "name": "KIA SELTOS",
+      "category": "Business SEdan",
+      "img": "/Kia Pictures/kia seltos.svg",
+      "bigimg": "/Kia Pictures/kia seltos.svg",
+      "money": "379 900 000",
+      "complectations": [
+        {
+          "id": "1779435705683",
+          "name": "Comfort",
+          "description": "LED fara, Kruiz-kontrol, 8-dyuymli displey, Orqa ko'rinish kamerasi.",
+          "price": "349 900 000"
+        }
+      ],
+      "features": [
+        {
+          "id": "1",
+          "title": "Aqlli texnologiyalar va mislsiz qulaylik",
+          "description": "Interyer haydovchi atrofida qurilgan. Zamonaviy ekran va yuqori sifatli materiallar har bir safarni qulay qiladi.",
+          "img": "/Kia Pictures/kia seltos.svg"
+        },
+        {
+          "id": "2",
+          "title": "Qulay salon va zamonaviy boshqaruv",
+          "description": "Keng salon, qulay o'rindiqlar va zamonaviy texnologiyalar haydash zavqini oshiradi.",
+          "img": "/Kia Pictures/kia seltos.svg"
+        }
+      ],
+      "id": "LaWzgr8_CSE"
+    }
+  ],
+  "test": [
+    {
+      "name": "Akramova Ferangiza",
+      "phone": "+998918402207",
+      "model": "KIA K5",
+      "comment": "Qulay va men buni haydab ko'rmoqchiman",
+      "date": "22/05/2026",
+      "id": "w1N0O3QSMBQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
